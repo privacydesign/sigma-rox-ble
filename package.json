@@ -1,0 +1,14 @@
+{
+  "name": "sigma-rox-ble",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Community reverse engineering of Sigma ROX BLE filesystem protocol",
+  "license": "MIT",
+  "exports": {
+    "./fsProtocol": "./reference/fsProtocol.ts",
+    "./client": "./reference/client.ts",
+    "./transport": "./reference/transport.ts",
+    "./examples": "./examples/convenience.ts"
+  }
+}
